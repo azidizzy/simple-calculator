@@ -1,0 +1,101 @@
+/* ============================
+   Calculator Container Styles
+============================ */
+.calculator_container {
+    border: 2px solid #333;            /* Dark border around the container */
+    padding: 20px;                      /* Space between content and border */
+    width: 400px;                       /* Fixed width of the container */
+    margin: 50px auto;                  /* Center horizontally and add vertical spacing */
+    border-radius: 10px;                /* Rounded corners */
+    background-color: #f9f9f9;          /* Light gray background */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+    
+    display: flex;                      /* Make container a flexbox */
+    flex-direction: column;             /* Stack child elements vertically */
+    align-items: center;                /* Center children horizontally */
+}
+
+/* ============================
+   Page Title Styles
+============================ */
+h1 {
+    font-family: 'Arial Black', Gadget, sans-serif;  /* Bold, strong font */
+    color: #333;                                     /* Dark gray color */
+    text-align: center;                              /* Center the title text */
+    margin-bottom: 20px;                             /* Space below the title */
+}
+
+/* ============================
+   Body Styles
+============================ */
+body {
+    font-family: 'Times New Roman', Times, serif;   /* Body text font */
+    max-width: 600px;                               /* Limit page width */
+    margin: 20px auto;                              /* Center page content horizontally */
+    padding: 20px;                                  /* Page padding */
+    /* border: 2px solid black;                        Outer border around the body */
+    background-color: #fff;                          /* White background for contrast */
+}
+
+/* ============================
+   Form Styles
+============================ */
+form {
+    width: 100%;                                     /* Form takes full container width */
+    display: flex;                                   /* Flexbox for form inputs */
+    flex-direction: column;                          /* Stack inputs vertically */
+    align-items: center;                             /* Center inputs horizontally */
+    padding: 20px;                                   /* Padding inside form */
+    border: 1px solid #ccc;                          /* Light gray border around form */
+    border-radius: 5px;                              /* Rounded corners */
+    background-color: #f9f9f9;                       /* Light background for form */
+    box-sizing: border-box;                          /* Include padding in width */
+}
+
+/* ============================
+   Input, Select, and Button Styles
+============================ */
+input, select, button { 
+    padding: 10px;                                   /* Space inside each input/button */
+    width: 90%;                                      /* Width relative to container (centered) */
+    margin: 10px 0;                                  /* Vertical spacing between elements */
+    border-radius: 5px;                              /* Rounded corners */
+    border: 1px solid #ccc;                          /* Light gray border */
+    font-size: 16px;                                 /* Comfortable font size */
+    box-sizing: border-box;                          /* Include padding in width */
+}
+
+/* Make select smaller if needed */
+select {
+    width: 50%;                                      /* Slightly smaller than inputs */
+}
+
+/* ============================
+   Button Styles
+============================ */
+button {
+    width: 100%;                                     /* Button spans full width of form */
+    background-color: green;                         /* Green button background */
+    color: white;                                    /* White text */
+    font-size: 18px;                                 /* Text size */
+    cursor: pointer;                                 /* Pointer on hover */
+    border: none;                                    /* Remove default button border */
+    border-radius: 5px;                              /* Rounded corners */
+    padding: 12px;                                   /* Button padding */
+}
+
+button:hover {
+    background-color: darkgreen;                     /* Darker green on hover */
+}
+
+/* ============================
+   Result Display Styles
+============================ */
+#result {
+    font-size: 24px;                                 /* Big font for visibility */
+    text-align: center;                              /* Center the result text */
+    font-weight: bold;                               /* Make result bold */
+    color: green;                                    /* Green text */
+    margin-top: 20px;                                /* Space above result */
+    width: 100%;                                     /* Full width to center inside container */
+}
